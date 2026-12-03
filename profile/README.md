@@ -8,3 +8,4 @@ List of domains:
 - [.is-a.stupid.cat](https://github.com/free-names/is-a.stupid.cat) 🐈
 - [.has-a.space](https://github.com/free-names/has-a.space) 🌌
 - [.is-a.wiki](https://github.com/free-names/is-a-wiki) 📚
+- [.loves.motorcycles](https://github.com/free-names/loves.motorcycles) 📚
